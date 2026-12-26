@@ -1,2 +1,15 @@
-# rot4-ssl-certificate-decoder
-Local X.509 certificate inspection, validity dates, SAN and SHA-256 fingerprint by ROT4.
+# ROT4 SSL Certificate Decoder
+
+Inspect X.509 certificate details privately in your browser.
+
+An English-language, client-side application by ROT4 Advanced Technology Solutions. No backend or third-party runtime dependencies.
+
+## Run locally
+
+```sh
+python -m http.server 8000 --bind 127.0.0.1 --directory docs
+node --test
+```
+Open http://127.0.0.1:8000. Deploy GitHub Pages from main /docs.
+
+See the on-page methodology and limitations. MIT license. https://rot4.com.eg
